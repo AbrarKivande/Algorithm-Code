@@ -18,10 +18,10 @@ public class Approach_2 {
                 sb.append(s.charAt(i));
             }
             else {
-                System.out.printf(sb+"\n");
+                System.out.printf(sb+"%n");
                 sb.setLength(0);
             }
         }
-        System.out.printf(sb+"\n");
+        System.out.printf(sb+"%n");
     }
 }
